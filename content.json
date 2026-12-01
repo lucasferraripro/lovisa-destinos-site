@@ -22,7 +22,10 @@
     "html": "Aéreo + hospedagem com café da manhã"
   },
   "lencois-pkg-price": {
-    "html": "R$<span style=\"color: rgb(36, 36, 36); font-family: &quot;Titillium Web&quot;; font-weight: 600; background-color: rgb(245, 245, 245);\">2.915,73</span>"
+    "html": "R$<span style=\"color: rgb(36, 36, 36); font-family: &quot;Titillium Web&quot;; font-weight: 600; background-color: rgb(245, 245, 245);\">2.915,73&nbsp; (</span>valor sujeito a alteração)",
+    "style": {
+      "fontSize": "15px"
+    }
   },
   "lencois-pkg-parcelas": {
     "html": "Até 10X sem juros"
@@ -69,7 +72,7 @@
     "html": "<br>"
   },
   "card3-title": {
-    "html": "Maceió"
+    "html": "Maceió (valor sujeito a alteração)"
   },
   "info-email": {
     "html": "vendas@lovisadestinos.com.br"
